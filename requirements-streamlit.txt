@@ -1,0 +1,6 @@
+# 旧版 Streamlit 前端（可选，需先安装 requirements.txt）
+-r requirements.txt
+streamlit>=1.28.0
+streamlit-autorefresh>=1.0.0
+requests>=2.31.0
+matplotlib>=3.7.0
