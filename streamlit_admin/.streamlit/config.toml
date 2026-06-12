@@ -1,0 +1,18 @@
+[theme]
+# 使用 "dark" 主题作为基础
+base = "dark"
+
+# 主要强调色 - 改为绿色
+primaryColor = "#4CAF50"
+
+# 背景颜色 - 保持深色
+backgroundColor = "#1E1E1E"
+
+# 次要背景颜色 - 稍微亮一点的深色
+secondaryBackgroundColor = "#2D2D2D"
+
+# 文本颜色
+textColor = "#FFFFFF"
+
+# 字体
+font = "sans serif"

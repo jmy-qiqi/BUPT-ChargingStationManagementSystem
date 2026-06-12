@@ -1,0 +1,14 @@
+fastapi/.idea/*
+streamlit/.idea/*
+*.pyc
+.idea/*
+
+# Python
+.venv/
+__pycache__/
+*.db
+
+# Node / Vue
+node_modules/
+dist/
+.DS_Store
